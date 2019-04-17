@@ -15,6 +15,7 @@ Developer Edition (64-bit) on Windows Server 2012 R2 Standard 6.3 <X64> (Build 9
 ```SQL
 SELECT @@version
 ```
+![@@version](/beumof/SQL-Server-Admin-scripts/wiki/images/2019-04-17_16-43-41.png)
 
 ### On the SSMS
 Check the version on the right of the instance name.
