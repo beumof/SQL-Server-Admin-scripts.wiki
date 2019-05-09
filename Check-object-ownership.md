@@ -1,6 +1,6 @@
 ## Check ownership of all objects in a DB
-Execute this script (you can use it also to filter by user)
-[CheckObjetcsOwnerships.sql](https://github.com/beumof/SQL-Server-Admin-scripts/blob/master/Users/CheckObjetcsOwnerships.sql)  
+Execute this script (you can use it also to filter by user)  
+[CheckObjectsOwnership.sql](/SQL-Server-Admin-scripts/Users/CheckObjectsOwnership.sql)  
 ![CheckObjects](../wiki/images/2019-05-09_10-57-45.png)
 
 To check it you can change one ownership: 
