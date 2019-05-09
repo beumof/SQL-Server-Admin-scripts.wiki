@@ -2,7 +2,7 @@
 Execute this script (you can use it also to filter by user)  
 [Users/CheckObjectsOwnership.sql](https://github.com/beumof/SQL-Server-Admin-scripts/blob/master/Users/CheckObjectsOwnership.sql)
 
-![CheckObjects](../images/2019-05-09_10-57-45.png)
+![CheckObjects](../wiki/images/2019-05-09_10-57-45.png)
 
 To check it you can change one ownership: 
 ```SQL
