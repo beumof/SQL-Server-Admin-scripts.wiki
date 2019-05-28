@@ -1,0 +1,3 @@
+Sometimes a system checking is needed, even though we are DBAs...
+## List latest server reboots
+[Wintel_GetLast10ServerReboots.ps1](https://github.com/beumof/SQL-Server-Admin-scripts/blob/master/Wintel_GetLast10ServerReboots.ps1)
